@@ -1,0 +1,189 @@
+@font-face {
+    font-family: "Klein";
+    src: url(../Font/Klein-ExtraLight-trial.ttf) format("truetype");
+}
+*{
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+body{
+    background-color: #000;
+    font-family: helvetica, sans-serif;
+}
+
+#header-container{
+    display: flex;
+    border: 1px solid #111;
+    justify-content: center;
+    align-items: center;
+    height: 70px;
+    background-color: #050506;
+}
+#header-container a{
+    font-family: "Maven Pro"; 
+    color: #FD6309;
+    font-size: 26px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.5s;
+
+}
+#header-container a:hover{
+    color: #f9f9f9;
+}
+
+#header-container img{
+    height: 30px;
+    width: 35px;
+    margin-right: 5px;
+    
+}
+
+#main-container{
+    font-family:"Klein",sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 150px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #ffffff;
+    text-shadow: 0 0 0px #fff;
+    font-weight: bold;
+    
+}
+
+#form-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 70px;
+}
+
+#form-container input{
+    width: 400px;
+    padding: 10px 5px;
+    font-size: 17px;
+    background: transparent;     
+    border: none;                
+    border-bottom: 2px solid #555; 
+    outline: none;               
+  
+    
+}
+#form-container input:hover{
+    border-bottom: 2px solid #FD6309
+}
+
+#form-container input::placeholder{
+    color: #fff;
+    
+}
+
+#separator{
+    display: flex;
+    margin: 50px auto 5px;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #555;
+    width: 400px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+#separator input{
+    background-color: transparent;
+    border: none;
+    color: #555;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 5px;
+   
+}
+
+#outher-links{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 25px;
+    
+}   
+
+#outher-links a{
+    color: #e97228;
+    margin: 0 10px;
+    text-transform: uppercase ;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.5s;
+
+}
+#outher-links a:hover{
+    color: #f9f9f9;
+}
+#footer{
+    text-align: left;
+    width: 1000px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+footer #footer-links{
+    display: flex;
+    margin-top: 300px;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    gap: 15px;
+    font-size: 14px;
+    
+}
+
+#footer-links a{
+    text-decoration: none;
+    color:#aca2a2;
+    transition: 0.5s;
+    
+}
+#footer-links a:hover{
+    color: #f9f9f9;
+}
+.barras{
+    color:#555 ;
+    font-size: 15px;
+}
+
+.linha{
+    border-bottom: 1px solid #555;
+    width: 1000px;
+    margin: 30px auto;
+}
+
+#textfooter{
+    display: flex;
+    margin-top: 30px;
+    margin-left: 460px;
+    text-align: right;
+    
+}
+#textfooter p{
+    text-transform: uppercase;
+    color: #aca2a2;
+    font-size: 20px;
+    margin-right: 10px;
+} 
+
+#copyright{
+    display: flex;
+    margin-left: 640px;
+    margin-top: -20px;
+    color: #aca2a2;
+    font-size: 12px;
+}
